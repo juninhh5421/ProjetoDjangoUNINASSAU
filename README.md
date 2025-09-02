@@ -1,27 +1,43 @@
-Projeto Django + Bootstrap
+🚀 PROJETO DJANGO + BOOTSTRAP
 
-Este é um projeto web desenvolvido em Django (versão 5.2.5) integrado com Bootstrap para estilização responsiva. O sistema oferece funcionalidades básicas de autenticação, incluindo cadastro, login, logout, alteração e recuperação de senha, além de páginas de perfil e tratamento personalizado de erros (404, 403 e 500).
+Bem-vindo(a) ao Projeto Django + Bootstrap, uma aplicação web desenvolvida com Django (versão 5.2.5) e estilizada com Bootstrap para uma experiência responsiva e moderna.
 
-Funcionalidades principais:
+✨ FUNCIONALIDADES PRINCIPAIS
 
-Sistema completo de autenticação de usuários usando os formulários nativos do Django
-Views protegidas com login obrigatório para perfil e alteração de senha
-Páginas personalizadas para erros HTTP comuns
-Integração com Bootstrap para uma interface limpa e responsiva
-Estrutura modular e organizada, seguindo boas práticas do Django
+✅ Autenticação Completa de Usuários: Cadastro, login, logout, alteração e recuperação de senha usando os formulários nativos do Django
+🔒 Proteção de Rotas: Views protegidas com login obrigatório para acessar perfil e alteração de senha
+⚙️ Páginas Personalizadas de Erro: Tratamento customizado para erros 404, 403 e 500
+🎨 Interface Responsiva: Layout clean e adaptável com Bootstrap
+🛠️ Estrutura Modular: Código organizado seguindo boas práticas do Django
 
-Tecnologias usadas:
+🛠️ TECNOLOGIAS UTILIZADAS
 
+Python 3.13 (ou versão compatível)
 Django 5.2.5
 Bootstrap 5 (via CDN ou arquivos estáticos)
-Python 3.13 (ou versão compatível)
 
-Como rodar o projeto:
+🚀 COMO RODAR ESTE PROJETO LOCALMENTE
+# Clone o repositório
+git clone https://github.com/seu-usuario/seu-repositorio.git
 
-Clone o repositório
-Crie um ambiente virtual Python
-Instale as dependências com pip install -r requirements.txt
-Rode as migrações: python manage.py migrate
+# Entre na pasta do projeto
+cd seu-repositorio
 
-Inicie o servidor local: python manage.py runserver
-Acesse http://127.0.0.1:8000/ no navegador
+# Crie e ative um ambiente virtual (recomendado)
+python -m venv venv
+# No Windows:
+venv\Scripts\activate
+# No Linux/macOS:
+source venv/bin/activate
+
+# Instale as dependências
+pip install -r requirements.txt
+
+# Rode as migrações do banco de dados
+python manage.py migrate
+
+# Inicie o servidor local
+python manage.py runserver
+
+
+Acesse em seu navegador: http://127.0.0.1:8000/
